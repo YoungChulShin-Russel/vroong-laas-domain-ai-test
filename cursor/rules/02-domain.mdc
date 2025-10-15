@@ -687,7 +687,6 @@ core/
 ```
 
 ### BaseException 템플릿
-
 ```java
 // core/common/exception/BaseException.java
 @Getter
